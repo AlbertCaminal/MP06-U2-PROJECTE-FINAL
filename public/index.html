@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alertes Meteorològiques</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Alertes Meteorològiques</h1>
+  </header>
+
+  <main>
+    <section id="formulari-alerta" class="form-section">
+      <h2>Nova Alerta</h2>
+      <form id="form-alerta">
+        <input type="hidden" id="alerta-id" value="">
+        <div class="form-group">
+          <label for="tipus">Tipus</label>
+          <input type="text" id="tipus" name="tipus" required placeholder="ex: Vent, Pluja, Neu">
+        </div>
+        <div class="form-group">
+          <label for="nivell">Nivell</label>
+          <select id="nivell" name="nivell" required>
+            <option value="">Selecciona...</option>
+            <option value="Verd">Verd</option>
+            <option value="Groc">Groc</option>
+            <option value="Taronja">Taronja</option>
+            <option value="Vermell">Vermell</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="area">Àrea</label>
+          <input type="text" id="area" name="area" required placeholder="ex: Costa Brava">
+        </div>
+        <div class="form-group">
+          <label for="descripcio">Descripció</label>
+          <textarea id="descripcio" name="descripcio" rows="3" placeholder="Descripció de l'alerta"></textarea>
+        </div>
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="activa" name="activa" checked>
+            Activa
+          </label>
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="btn-submit">Crear Alerta</button>
+          <button type="button" id="btn-cancelar" class="btn-secondary" style="display: none;">Cancel·lar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="llista-alertes">
+      <h2>Llista d'Alertes</h2>
+      <div id="alertes-container">
+        <!-- Les alertes es carreguen dinàmicament -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

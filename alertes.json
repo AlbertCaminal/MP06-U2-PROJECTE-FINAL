@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1772648833755",
+    "tipus": "dgadfgaerg",
+    "nivell": "Vermell",
+    "area": "agadfg",
+    "descripcio": "fagadfgdafgadfg",
+    "activa": true
+  },
+  {
+    "id": "1772648838999",
+    "tipus": "dfdf",
+    "nivell": "Verd",
+    "area": "dfdf",
+    "descripcio": "dsss",
+    "activa": true
+  },
+  {
+    "id": "1772700615716",
+    "tipus": "neu",
+    "nivell": "Groc",
+    "area": "Barcelona",
+    "descripcio": "",
+    "activa": true
+  },
+  {
+    "id": "1772700893863",
+    "tipus": "asdsad",
+    "nivell": "Vermell",
+    "area": "fsdfsdfdsf",
+    "descripcio": "sfdwqeqw",
+    "activa": true
+  },
+  {
+    "id": "1772701140250",
+    "tipus": "asdfasd",
+    "nivell": "Groc",
+    "area": "asdasd",
+    "descripcio": "asd",
+    "activa": true
+  },
+  {
+    "id": "1772701449284",
+    "tipus": "asdsad",
+    "nivell": "Groc",
+    "area": "asdsadasd",
+    "descripcio": "sadasdasd",
+    "activa": true
+  }
+]
